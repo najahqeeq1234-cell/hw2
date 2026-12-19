@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YouTube Search - Najah</string>
+    <string name="app_subtitle">Search and explore YouTube videos</string>
+    <string name="search_hint">Search YouTube videos…</string>
+    <string name="search_button">Search</string>
+    <string name="filters_button">Filters</string>
+    <string name="filters_sort_label">Sort by</string>
+    <string name="filters_date_label">Upload date</string>
+    <string name="filters_duration_label">Duration</string>
+    <string name="filters_channel_label">Channel ID (optional)</string>
+    <string name="filters_channel_hint">e.g. UC_x5XG1OV2P6uZZ5FSM9Ttw</string>
+    <string name="filters_apply">Apply Filters</string>
+    <string name="filters_reset">Reset</string>
+    <string name="retry_button">Retry</string>
+    <string name="initial_title">Search YouTube</string>
+    <string name="initial_message">Enter a keyword above and tap Search or press Enter on your keyboard.</string>
+    <string name="empty_title">No Results Found</string>
+    <string name="empty_message_format">No videos matched \"%1$s\". Try a different keyword or adjust your filters.</string>
+    <string name="error_title">Something Went Wrong</string>
+    <string name="results_count_format">Showing %1$d results</string>
+    <string name="thumbnail_content_description">Video thumbnail</string>
+</resources>

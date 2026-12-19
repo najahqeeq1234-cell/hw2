@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="youtube_red">#FF0000</color>
+    <color name="youtube_red_dark">#CC0000</color>
+    <color name="background_light">#F8F9FA</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_subtle">#F1F3F4</color>
+    <color name="border_light">#E0E3E7</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="error_red">#B91C1C</color>
+</resources>
